@@ -1,0 +1,20 @@
+[
+{
+  "directory": "C:/Users/User/Desktop/graph-traversal-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\graph_benchmark.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=c++20 -O3 -march=native -Wall -Wextra -DNDEBUG -o CMakeFiles\\graph_benchmark.dir\\src\\main.cpp.obj -c C:\\Users\\User\\Desktop\\graph-traversal-cpp\\src\\main.cpp",
+  "file": "C:/Users/User/Desktop/graph-traversal-cpp/src/main.cpp",
+  "output": "CMakeFiles/graph_benchmark.dir/src/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/User/Desktop/graph-traversal-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\graph_benchmark.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=c++20 -O3 -march=native -Wall -Wextra -DNDEBUG -o CMakeFiles\\graph_benchmark.dir\\src\\generators.cpp.obj -c C:\\Users\\User\\Desktop\\graph-traversal-cpp\\src\\generators.cpp",
+  "file": "C:/Users/User/Desktop/graph-traversal-cpp/src/generators.cpp",
+  "output": "CMakeFiles/graph_benchmark.dir/src/generators.cpp.obj"
+},
+{
+  "directory": "C:/Users/User/Desktop/graph-traversal-cpp/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles\\graph_benchmark.dir\\includes_CXX.rsp -O3 -DNDEBUG -std=c++20 -O3 -march=native -Wall -Wextra -DNDEBUG -o CMakeFiles\\graph_benchmark.dir\\src\\benchmark.cpp.obj -c C:\\Users\\User\\Desktop\\graph-traversal-cpp\\src\\benchmark.cpp",
+  "file": "C:/Users/User/Desktop/graph-traversal-cpp/src/benchmark.cpp",
+  "output": "CMakeFiles/graph_benchmark.dir/src/benchmark.cpp.obj"
+}
+]
