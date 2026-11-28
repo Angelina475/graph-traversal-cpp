@@ -61,9 +61,9 @@ int main(int argc, char* argv[]) {
     csv << "Experiment,Topology,Vertices,Edges,Density,Representation,Algorithm,AvgTimeMs,Visited,PathLength,PeakMemMB,Status\n";
     csv << std::fixed << std::setprecision(4);
 
-    // СЕРІЯ 1: Вплив щільності на випадкових графах (V = 1000)
-    std::cout << "[1/3] Запуск Серії 1 (різна щільність, V = 1000)...\n";
-    int n_dense_test = 1000;
+    // СЕРІЯ 1: Вплив щільності на випадкових графах (V = 10000)
+    std::cout << "[1/3] Запуск Серії 1 (різна щільність, V = 10000)...\n";
+    int n_dense_test = 10000;
     std::vector<double> densities = {0.005, 0.05, 0.25, 0.50, 0.90};
 
     for (double d : densities) {
@@ -123,10 +123,11 @@ int main(int argc, char* argv[]) {
     // СЕРІЯ 2: Порівняння топологій та оптимальності шляхів
     std::cout << "[2/3] Запуск Серії 2 (топології графів та довжина шляхів)...\n";
     std::vector<std::pair<GraphTopology, int>> topologies = {
-        {GraphTopology::Tree, 1000},
-        {GraphTopology::Grid, 1000},
-        {GraphTopology::ScaleFree, 1000},
-        {GraphTopology::Complete, 500}
+        {GraphTopology::Tree, 10000},
+        {GraphTopology::Grid, 10000},
+        {GraphTopology::ScaleFree, 10000},
+        {GraphTopology::Complete, 5000},
+        {GraphTopology::PathChain, 10000},
     };
 
     for (auto [topo, n] : topologies) {
@@ -163,7 +164,7 @@ int main(int argc, char* argv[]) {
 
     // СЕРІЯ 3: Масштабованість та стрес-тест переповнення стека рекурсивним DFS
     std::cout << "[3/3] Запуск Серії 3 (масштабованість та стрес-тест рекурсії)...\n";
-    std::vector<int> chain_sizes = {1000, 2000, 10000, 25000};
+    std::vector<int> chain_sizes = {10000, 20000, 100000, 250000};
     for (int n : chain_sizes) {
         auto edge_data = generateGraphEdges(GraphTopology::PathChain, n, 0.0, 42);
         auto lg = buildGraphFromEdges<ListGraph>(edge_data);
